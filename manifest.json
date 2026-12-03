@@ -1,6 +1,6 @@
 {
   "files": {
-    "calculators": 62241122,
+    "calculators": 62241123,
     "checklists": 1,
     "ecg-rhythms/accelerated-idioventricular-rhythm": 9,
     "ecg-rhythms/agonal-rhythm": 4,
@@ -362,9 +362,9 @@
     "guidelines/vertigo": 4,
     "guidelines/vestibular-rehabilitation-persistent-dizziness": 2,
     "medications": 130428515,
-    "mnemonics": 141952569,
+    "mnemonics": 141952570,
     "references": 90878010
   },
-  "lastUpdated": "2026-06-01T02:28:54Z",
-  "version": 26
+  "lastUpdated": "2026-12-03T07:30:04Z",
+  "version": 27
 }

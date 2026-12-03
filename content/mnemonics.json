@@ -12,7 +12,8 @@
       { "letter": "U", "term": "Unresponsive", "detail": "Patient does not respond to any stimuli." }
     ],
     "tags": ["consciousness", "neuro", "gcs", "responsiveness", "level of consciousness", "loc"],
-    "relatedCalculatorIDs": ["gcs"]
+    "relatedCalculatorIDs": ["gcs"],
+    "relatedGuidelineIDs": ["altered-level-of-consciousness", "unconsciousness"]
   },
   {
     "id": "sample",
@@ -29,7 +30,8 @@
       { "letter": "E", "term": "Events Leading Up", "detail": "What was happening before the emergency? What caused the current complaint?" }
     ],
     "tags": ["history", "assessment", "history taking", "ample"],
-    "relatedCalculatorIDs": []
+    "relatedCalculatorIDs": [],
+    "relatedGuidelineIDs": ["patient-assessment-capacity-consent-refusal"]
   },
   {
     "id": "opqrst",
@@ -46,7 +48,8 @@
       { "letter": "T", "term": "Time", "detail": "How long has it lasted? Is it constant or intermittent? Any prior episodes?" }
     ],
     "tags": ["pain", "assessment", "history", "chest pain", "abdominal pain"],
-    "relatedCalculatorIDs": []
+    "relatedCalculatorIDs": [],
+    "relatedGuidelineIDs": ["pain-management", "thoracic-pain", "abdominal-pain"]
   },
   {
     "id": "sbar",
@@ -61,7 +64,8 @@
       { "letter": "R", "term": "Recommendation", "detail": "What you need from the recipient: specific intervention, decision, or action required." }
     ],
     "tags": ["handover", "communication", "handoff", "isbar", "clinical handover"],
-    "relatedCalculatorIDs": []
+    "relatedCalculatorIDs": [],
+    "relatedGuidelineIDs": ["proc-hospital-handover"]
   },
   {
     "id": "isbar",
@@ -77,7 +81,8 @@
       { "letter": "R", "term": "Recommendation", "detail": "What action is needed from the receiving team?" }
     ],
     "tags": ["handover", "communication", "sbar", "handoff", "clinical handover"],
-    "relatedCalculatorIDs": []
+    "relatedCalculatorIDs": [],
+    "relatedGuidelineIDs": ["proc-hospital-handover"]
   },
   {
     "id": "drsabcd",
@@ -95,7 +100,8 @@
       { "letter": "D", "term": "Defibrillation", "detail": "Apply AED as soon as available. Analyse rhythm and deliver shock if advised." }
     ],
     "tags": ["resuscitation", "cardiac arrest", "cpr", "bls", "basic life support", "primary survey"],
-    "relatedCalculatorIDs": []
+    "relatedCalculatorIDs": [],
+    "relatedGuidelineIDs": ["adult-resuscitation", "skill-primary-survey"]
   },
   {
     "id": "methane",
@@ -113,7 +119,8 @@
       { "letter": "E", "term": "Emergency Services", "detail": "Which services are present and which are required (ambulance, fire, police, HART, BASICS)." }
     ],
     "tags": ["major incident", "mass casualty", "mci", "declaration", "scene report"],
-    "relatedCalculatorIDs": []
+    "relatedCalculatorIDs": [],
+    "relatedGuidelineIDs": ["proc-mci"]
   },
   {
     "id": "ample",
@@ -129,7 +136,8 @@
       { "letter": "E", "term": "Events / Environment", "detail": "Mechanism of injury or circumstances leading to the current presentation." }
     ],
     "tags": ["history", "assessment", "trauma", "atls", "sample"],
-    "relatedCalculatorIDs": []
+    "relatedCalculatorIDs": [],
+    "relatedGuidelineIDs": ["patient-assessment-capacity-consent-refusal", "traumatic-resuscitation-algorithm"]
   },
   {
     "id": "dcap_btls",
@@ -148,7 +156,8 @@
       { "letter": "S", "term": "Swelling", "detail": "Oedema indicating inflammation, haematoma, or fracture." }
     ],
     "tags": ["trauma", "secondary survey", "assessment", "physical examination"],
-    "relatedCalculatorIDs": []
+    "relatedCalculatorIDs": [],
+    "relatedGuidelineIDs": ["skill-primary-survey", "traumatic-resuscitation-algorithm"]
   },
   {
     "id": "aeiou_tips",
@@ -168,7 +177,8 @@
       { "letter": "S", "term": "Stroke / Structural", "detail": "Ischaemic stroke, haemorrhagic stroke, intracranial mass. Assess for focal neurology." }
     ],
     "tags": ["altered consciousness", "confusion", "differential diagnosis", "aoc", "loc"],
-    "relatedCalculatorIDs": []
+    "relatedCalculatorIDs": [],
+    "relatedGuidelineIDs": ["altered-level-of-consciousness", "unconsciousness"]
   },
   {
     "id": "fast",
@@ -183,7 +193,8 @@
       { "letter": "T", "term": "Time", "detail": "Note the time of symptom onset. Call for urgent help immediately." }
     ],
     "tags": ["stroke", "tia", "facial droop", "arm weakness", "slurred speech", "befast"],
-    "relatedCalculatorIDs": ["race_score"]
+    "relatedCalculatorIDs": ["race_score"],
+    "relatedGuidelineIDs": ["stroke-tia"]
   },
   {
     "id": "befast",
@@ -200,7 +211,8 @@
       { "letter": "T", "term": "Time", "detail": "Time last known well. Activate stroke pathway immediately." }
     ],
     "tags": ["stroke", "tia", "posterior circulation", "fast", "race"],
-    "relatedCalculatorIDs": ["race_score"]
+    "relatedCalculatorIDs": ["race_score"],
+    "relatedGuidelineIDs": ["stroke-tia"]
   },
   {
     "id": "hs_and_ts",
@@ -219,7 +231,8 @@
       { "letter": "T", "term": "Thrombosis (PE/ACS)", "detail": "Pulmonary embolism or acute coronary syndrome. Consider thrombolysis in cardiac arrest." }
     ],
     "tags": ["cardiac arrest", "reversible causes", "resuscitation", "cpr", "4hs 4ts"],
-    "relatedCalculatorIDs": []
+    "relatedCalculatorIDs": [],
+    "relatedGuidelineIDs": ["adult-resuscitation"]
   },
   {
     "id": "pea",
@@ -233,7 +246,8 @@
       { "letter": "A", "term": "Activity", "detail": "Cardiac electrical activity present but not generating cardiac output." }
     ],
     "tags": ["cardiac arrest", "ecg", "resuscitation", "pulseless", "emd"],
-    "relatedCalculatorIDs": []
+    "relatedCalculatorIDs": [],
+    "relatedGuidelineIDs": ["adult-resuscitation"]
   },
   {
     "id": "rosc",
@@ -248,7 +262,8 @@
       { "letter": "C", "term": "Circulation", "detail": "A perfusing cardiac rhythm producing a palpable pulse." }
     ],
     "tags": ["cardiac arrest", "resuscitation", "post-rosc", "post resuscitation care"],
-    "relatedCalculatorIDs": []
+    "relatedCalculatorIDs": [],
+    "relatedGuidelineIDs": ["post-resuscitation-care"]
   },
   {
     "id": "wetflag",
@@ -283,7 +298,8 @@
       { "letter": "T", "term": "Type", "detail": "Type of incident." }
     ],
     "tags": ["major incident", "mass casualty", "scene report", "methane"],
-    "relatedCalculatorIDs": []
+    "relatedCalculatorIDs": [],
+    "relatedGuidelineIDs": ["proc-mci"]
   },
   {
     "id": "start_triage",
@@ -299,7 +315,8 @@
       { "letter": "T", "term": "Treatment", "detail": "Basic life-saving interventions: open airway, control haemorrhage." }
     ],
     "tags": ["triage", "major incident", "mass casualty", "mci", "sieve", "sort"],
-    "relatedCalculatorIDs": []
+    "relatedCalculatorIDs": [],
+    "relatedGuidelineIDs": ["proc-mci"]
   },
   {
     "id": "ticls",
@@ -389,7 +406,8 @@
       { "letter": "E", "term": "Equipment Failure", "detail": "Check the ventilator circuit, O2 supply, connections, and bag-valve-mask as backup." }
     ],
     "tags": ["ventilation", "intubation", "ett", "troubleshooting", "deterioration"],
-    "relatedCalculatorIDs": []
+    "relatedCalculatorIDs": [],
+    "relatedGuidelineIDs": ["tracheostomy-laryngectomy-airway-emergencies"]
   },
   {
     "id": "mona",
@@ -404,7 +422,8 @@
       { "letter": "A", "term": "Aspirin", "detail": "300 mg loading dose (chewed). Antiplatelet agent - cornerstone of ACS management." }
     ],
     "tags": ["acs", "chest pain", "stemi", "nstemi", "cardiac", "aspirin", "gtn"],
-    "relatedCalculatorIDs": []
+    "relatedCalculatorIDs": [],
+    "relatedGuidelineIDs": ["acute-coronary-syndrome"]
   },
   {
     "id": "abcde",
@@ -436,7 +455,8 @@
       { "letter": "L", "term": "to Light", "detail": "Unreactive (fixed) pupils may indicate herniation, brainstem death, or drug effect (opioids: pinpoint; atropine: dilated)." }
     ],
     "tags": ["pupils", "neurological", "consciousness", "gcs", "herniation"],
-    "relatedCalculatorIDs": []
+    "relatedCalculatorIDs": [],
+    "relatedGuidelineIDs": ["altered-level-of-consciousness", "traumatic-brain-injury", "unconsciousness"]
   },
   {
     "id": "socrates",
@@ -1485,7 +1505,8 @@
       { "letter": "E", "term": "Extinct", "detail": "Once recognised, do not commence resuscitation. Preserve the scene, document thoroughly, notify medical direction and relevant authorities per local protocol." }
     ],
     "tags": ["death", "deceased", "resuscitation", "cessation", "advance directive", "medico-legal", "role", "doa"],
-    "relatedCalculatorIDs": []
+    "relatedCalculatorIDs": [],
+    "relatedGuidelineIDs": ["proc-death-on-site"]
   },
   {
     "id": "txa",
